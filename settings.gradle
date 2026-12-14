@@ -1,0 +1,3 @@
+rootProject.name = 'medical-microservices'
+
+include 'medical-discovery-server', 'patient-service', 'doctor-service', 'appointment-service'
